@@ -1,0 +1,8 @@
+node_modules/
+*.sqlite*
+public/app.js
+public/app.css
+.env*
+*.csv
+Futai-*.json
+*.log

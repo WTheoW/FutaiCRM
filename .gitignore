@@ -1,8 +1,14 @@
 node_modules/
+dist/
+.venv/
+*.db*
+__pycache__/
+.env
+.pytest_cache/
+test-results/
+*.log
 *.sqlite*
-public/app.js
-public/app.css
 .env*
 *.csv
 Futai-*.json
-*.log
+.ruff_cache/

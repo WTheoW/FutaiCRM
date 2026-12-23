@@ -2,26 +2,33 @@
   "name": "futaicrm",
   "version": "1.0.0",
   "description": "",
-  "main": "server.cjs",
+  "main": "index.js",
   "scripts": {
-    "test": "node test.cjs",
-    "start": "node server.cjs",
-    "build": "esbuild app.jsx --bundle --outfile=public/app.js --minify"
+    "test": "playwright test",
+    "build": "vite build",
+    "start": ".venv\\Scripts\\python.exe -m uvicorn main:app --port 8000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WTheoW/FutaiCRM.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/WTheoW/FutaiCRM/issues"
+  },
+  "homepage": "https://github.com/WTheoW/FutaiCRM#readme",
   "dependencies": {
-    "esbuild": "^0.28.2",
-    "flag-icons": "^7.9.0",
     "lucide-react": "^1.95.0",
-    "papaparse": "^5.7.2",
-    "playwright-core": "^1.66.1",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
-    "prettier": "^3.10.3"
+    "@playwright/test": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.5"
   }
 }

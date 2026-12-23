@@ -1,10 +1,10 @@
 @echo off
 cd /d "%~dp0"
-powershell -NoProfile -Command "if (Get-NetTCPConnection -State Listen -LocalPort 3100 -ErrorAction SilentlyContinue) {exit 0} else {exit 1}"
-if not errorlevel 1 (
- start "" "http://127.0.0.1:3100"
- exit /b
-)
-start "" /b powershell -NoProfile -Command "Start-Sleep -Seconds 2; Start-Process 'http://127.0.0.1:3100'"
-node server.cjs
+echo Futai CRM http://127.0.0.1:8000
+call npm.cmd run build
+if errorlevel 1 goto failed
+call npm.cmd start
+if not errorlevel 1 exit /b
+:failed
+echo Check README.md for setup instructions.
 pause
